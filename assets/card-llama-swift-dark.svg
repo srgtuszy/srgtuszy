@@ -1,0 +1,72 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 432 186" width="432" height="186" role="img" aria-labelledby="card-llama-swift-dark-title card-llama-swift-dark-desc">
+  <title id="card-llama-swift-dark-title">llama-cpp-swift — Swift · C++</title>
+  <desc id="card-llama-swift-dark-desc">llama-cpp-swift: Structured-concurrency Swift bindings for on-device llama.cpp inference.</desc>
+  <defs>
+    <clipPath id="card-llama-swift-dark-clip">
+      <rect x="0.5" y="0.5" width="431" height="185" rx="10"/>
+    </clipPath>
+    <linearGradient id="card-llama-swift-dark-bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#161b22"/>
+      <stop offset="100%" stop-color="#131820"/>
+    </linearGradient>
+  </defs>
+  <style>
+    .sans { font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif; }
+    .mono { font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", "Courier New", monospace; }
+    .pulse { animation: statusPulse 3.2s ease-in-out infinite; }
+    @keyframes statusPulse {
+      0%, 100% { opacity: 0.95; }
+      50% { opacity: 0.35; }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      .pulse { animation: none !important; opacity: 0.95; }
+    }
+  </style>
+
+  <!-- Card Frame -->
+  <g clip-path="url(#card-llama-swift-dark-clip)">
+    <rect x="0.5" y="0.5" width="431" height="185" rx="10" fill="url(#card-llama-swift-dark-bg)"/>
+    <rect x="0.5" y="0.5" width="431" height="2.5" fill="#bc8cff" opacity="0.85"/>
+  </g>
+  <rect x="0.5" y="0.5" width="431" height="185" rx="10" fill="none" stroke="#30363d" stroke-width="1"/>
+
+  <!-- Header Row -->
+  <circle cx="23" cy="28" r="4" fill="#bc8cff"/>
+  <text x="35" y="33" class="sans" font-size="16" font-weight="700" letter-spacing="-0.2" fill="#e6edf3">llama-cpp-swift</text>
+  <rect x="330" y="17" width="84" height="21" rx="10.5" fill="#1f2630" stroke="#30363d" stroke-width="1"/>
+  <text x="372.0" y="30.5" text-anchor="middle" class="mono" font-size="9.5" font-weight="500" fill="#c9d1d9">Swift · C++</text>
+
+  <!-- Hook Copy -->
+  <text x="19" y="57" class="sans" font-size="12.5" fill="#9198a1">Structured-concurrency Swift bindings for</text>
+  <text x="19" y="74" class="sans" font-size="12.5" fill="#9198a1">on-device llama.cpp inference.</text>
+
+  <!-- Inline Architecture Schematic -->
+  <rect x="18" y="90" width="396" height="58" rx="7" fill="#0d1117" stroke="#21262d" stroke-width="1"/>
+  <g>
+    <g>
+      <rect x="28.0" y="100" width="108" height="38" rx="5" fill="#161b22" stroke="#30363d" stroke-width="1"/>
+      <text x="82.0" y="115.5" text-anchor="middle" class="mono" font-size="10" font-weight="600" fill="#e6edf3">llama.cpp</text>
+      <text x="82.0" y="129.5" text-anchor="middle" class="mono" font-size="9" fill="#8b949e">C API</text>
+    </g>
+    <line x1="138.0" y1="119.0" x2="151.5" y2="119.0" stroke="#6e7681" stroke-width="1.1"/>
+    <path d="M 148.5 116.0 L 152.0 119.0 L 148.5 122.0" fill="none" stroke="#bc8cff" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/>
+    <g>
+      <rect x="154.0" y="100" width="102" height="38" rx="5" fill="#161b22" stroke="#bc8cff" stroke-width="1.1"/>
+      <text x="205.0" y="115.5" text-anchor="middle" class="mono" font-size="10" font-weight="600" fill="#e6edf3">AsyncStream</text>
+      <text x="205.0" y="129.5" text-anchor="middle" class="mono" font-size="9" fill="#bc8cff">structured</text>
+    </g>
+    <line x1="258.0" y1="119.0" x2="271.5" y2="119.0" stroke="#6e7681" stroke-width="1.1"/>
+    <path d="M 268.5 116.0 L 272.0 119.0 L 268.5 122.0" fill="none" stroke="#bc8cff" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/>
+    <g>
+      <rect x="274.0" y="100" width="130" height="38" rx="5" fill="#211936" stroke="#44306e" stroke-width="1"/>
+      <text x="339.0" y="115.5" text-anchor="middle" class="mono" font-size="9.5" font-weight="600" fill="#e6edf3">macOS · iOS · Linux</text>
+      <text x="339.0" y="129.5" text-anchor="middle" class="mono" font-size="9" fill="#bc8cff">on-device</text>
+    </g>
+  </g>
+
+  <!-- Footer Metadata & Click Cue -->
+  <circle cx="23" cy="166.5" r="2.7" fill="#bc8cff"/>
+  <text x="32" y="170" class="mono" font-size="9.5" fill="#7d8590">SPM · C API interop</text>
+  <text x="398" y="170" text-anchor="end" class="mono" font-size="9.5" fill="#7d8590">srgtuszy/llama-cpp-swift</text>
+  <path d="M 404.5 169.5 L 411 163 M 406 163 L 411 163 L 411 168" fill="none" stroke="#bc8cff" stroke-width="1.25" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

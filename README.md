@@ -1,54 +1,49 @@
-## Hi there I'm Mike 👋 
+<h3 align="center">Michal Tuszynski</h3>
 
-I'm a developer who specialises in native mobile apps for iOS and Android (in that order) which live on the intersection of physical and digital worlds.
+<p align="center">
+  Bare-metal Linux, local AI runtimes, agent tooling &amp; IoT / BLE<br>
+  <samp>
+    <a href="https://www.linkedin.com/in/srgtuszy/">linkedin</a> ·
+    <a href="https://x.com/srgtuszy">@srgtuszy</a> ·
+    <a href="https://srgtuszy.com">srgtuszy.com</a>
+  </samp>
+</p>
 
-## Tools I use during work 
+<!--
+DAY-1 DEPLOYMENT SWAP:
+If deploying before `srgtuszy/svc0-os` and `srgtuszy/pi-strata-harness` are flipped public, replace the two linked cards below with these unlinked <picture> elements so every link resolves HTTP 200:
 
-| iOS 📱 | Android 🤖 | IoT 🦾 | AI 🧠
-|---------|---------| --------- | ---------
-| Swift  | Kotlin  | Arduino | Gemini
-| SwiftUI  | Jetpack Compose | Raspberry Pi | llama-cpp
-| CoreBluetooth  | Android Auto | Espressif | mlx-swift
-|  CarPlay | | [BlueZ](http://www.bluez.org) | GenKit
+Row 1 (unlinked svc0-os):
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/card-svc0-os-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="./assets/card-svc0-os-light.svg">
+    <img alt="svc0-os — Pure-Rust Linux OS where PID 1 runs local Gemma, no C, no /bin/sh" src="./assets/card-svc0-os-light.svg" width="414">
+  </picture>
 
-I'm also one of those dinasours who worked with Objective-C and UIKit and XML-based Android views.
+Row 2 (unlinked pi-strata-harness):
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/card-pi-strata-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="./assets/card-pi-strata-light.svg">
+    <img alt="pi-strata-harness — Hardware-aware subagent scheduler and prefix-safe tool offloading for local models" src="./assets/card-pi-strata-light.svg" width="414">
+  </picture>
+-->
 
-### Some of the stuff I created:
+<p align="center">
+  <a href="https://github.com/srgtuszy/svc0-os"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/card-svc0-os-dark.svg"><source media="(prefers-color-scheme: light)" srcset="./assets/card-svc0-os-light.svg"><img alt="svc0-os — Pure-Rust Linux OS where PID 1 runs local Gemma, no C, no /bin/sh" src="./assets/card-svc0-os-light.svg" width="414"></picture></a>&nbsp;&nbsp;&nbsp;<a href="https://github.com/srgtuszy/agy-strata-plugin"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/card-agy-strata-dark.svg"><source media="(prefers-color-scheme: light)" srcset="./assets/card-agy-strata-light.svg"><img alt="agy-strata-plugin — Bring-your-own local MoE engine into Antigravity without breaking prefix caches" src="./assets/card-agy-strata-light.svg" width="414"></picture></a>
+</p>
 
-- [MTLabel](https://github.com/srgtuszy/MTLabel) Back in the day, `UILabel` was pretty limited so I rewrote it with some fireworks
-- [Base64Stream](https://github.com/srgtuszy/Base64Stream) You have a large base64 encoded file? Convert it to a stream instead!
-- [AndroidAr](https://github.com/srgtuszy/AndroidAr) I used to do some AR stuff on Android a while back before ARCore. I shared some of the code I used to make future devs life a little easier.
-- [llama-cpp-swift](https://github.com/srgtuszy/llama-cpp-swift) Swift bindings for talking with LLama and other compatible LLMs on your Apple devices
+<p align="center">
+  <a href="https://github.com/srgtuszy/pi-strata-harness"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/card-pi-strata-dark.svg"><source media="(prefers-color-scheme: light)" srcset="./assets/card-pi-strata-light.svg"><img alt="pi-strata-harness — Hardware-aware subagent scheduler and prefix-safe tool offloading for local models" src="./assets/card-pi-strata-light.svg" width="414"></picture></a>&nbsp;&nbsp;&nbsp;<a href="https://github.com/srgtuszy/llama-cpp-swift"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/card-llama-swift-dark.svg"><source media="(prefers-color-scheme: light)" srcset="./assets/card-llama-swift-light.svg"><img alt="llama-cpp-swift — Structured-concurrency Swift bindings for on-device llama.cpp inference" src="./assets/card-llama-swift-light.svg" width="414"></picture></a>
+</p>
 
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/hardware-stack-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="./assets/hardware-stack-light.svg">
+    <img alt="Hardware &amp; Inference Stack — gigachad: Ryzen 7 7700, Radeon AI PRO R9700 RDNA4 gfx1201 32 GB ROCm 7.2, Strata and llama.cpp Hybrid MoE 128K, Raspberry Pi 5 BLE and Embedded IoT" src="./assets/hardware-stack-light.svg" width="840">
+  </picture>
+</p>
 
-## Stats
-
-<div align="center">
-  <table>
-    <tr>
-      <td align="center" valign="middle">
-        <img src="https://github-readme-stats.vercel.app/api?username=srgtuszy&show_icons=true&theme=radical" />
-      </td>
-      <td align="center" valign="middle">
-        <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=srgtuszy&theme=radical" />
-      </td>
-    </tr>
-  </table>
-</div>
-
-### Hackatons
-
-I love taking part in Hackatons. I also managed to win some of them. Quite recently, I've won [HackYeah 2023](https://www.youtube.com/watch?v=KSgIre2zTdk) cybersecurity task and [AngelHack Warsaw 2024](https://angelhack.com/hackglobal/warsaw/) social responsibility track.
-
-
-<img width="800" alt="Screenshot 2024-03-14 at 11 58 37" src="https://github.com/srgtuszy/srgtuszy/assets/290669/3ddde2bc-02e7-4e76-84d4-b4cf89d9a5d7">
-
-![449368411_896454152517738_13878880233017553_n-3](https://github.com/user-attachments/assets/6920b20a-66c7-4e99-baa0-c0b4433f2cc3)
-
-
-### I occasionally speak at conferences such as:
-
-- [Pozitiv Tech 2022](https://www.youtube.com/watch?v=dnBIwZiI9zY&t=5s) 🇵🇱
-- [Mobilization - Android Persistence 2012](https://www.youtube.com/watch?v=_uypUKZKNdM) 🇵🇱
-- [Mobilization - Objective-C Runtime 2013](https://www.youtube.com/watch?v=-cY_2FmD6R4) 🇵🇱
-- Droidcon.nl NFC on Android 🇳🇱
+<p align="center">
+  <samp>hardware, inference &amp; IoT notes → <a href="https://srgtuszy.com">srgtuszy.com</a></samp>
+</p>
